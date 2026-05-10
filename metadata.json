@@ -1,0 +1,6 @@
+{
+  "name": "Quizzical",
+  "description": "A polished, AI-powered quiz platform for testing your knowledge across various domains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI-powered question generation"]
+}
